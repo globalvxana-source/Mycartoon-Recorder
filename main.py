@@ -20,15 +20,7 @@ MIXDROP_EMAIL = "mllegend249@gmail.com"
 PORT = 10000
 
 LINKS = [ 
-         "https://chaturbate.com/pamelacullen",
-         
-         "https://chaturbate.com/chlooee_",
-         
-         "https://chaturbate.com/_natasha18_",
-         
-         "https://chaturbate.com/pucca7",
-         
-         "https://chaturbate.com/skinny_laura",
+         "https://www.cam4.com/boby_brown2023",
 ]
 WATCH_FILE = "watchlist.json"
 recording_tasks = {}
